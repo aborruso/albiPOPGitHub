@@ -15,20 +15,13 @@ jobs:
       uses: actions/checkout@v2
       with:
         fetch-depth: 0
-    - name: crea cartella utente bin, copia dentro l'eseguibile di miller e scrape, installa xmlstarlet, gooodtables e yq
-      run: |-
-        mkdir -p ~/bin
-        cp bin/mlr ~/bin
-        cp bin/scrape ~/bin
-        cp bin/rsspls ~/bin
-        cd ~/bin
-        chmod +x mlr
-        chmod +x scrape
-        chmod +x rsspls
+    - uses: astral-sh/setup-uv@v6
+    - name: Installa scrape-cli e xmlstarlet
+      run: |
+        uv tool install scrape-cli
+        echo "$(uv tool dir --bin)" >> "$GITHUB_PATH"
         sudo apt-get update
         sudo apt-get install -y xmlstarlet
-        pip install --user yq
-#        sudo pip install goodtables
     - name: scarica i dati e crea feed
       env:
         SUPER_SECRET: ${{ secrets.IFTTT }}

@@ -1,5 +1,9 @@
 # LOG.md
 
+## 2026-12-01
+
+- c_a546 (Bagheria), #20: migrazione al nuovo albo Halley. Prova locale: 30 atti su 3 pagine, documenti verificati senza cookie e XML valido.
+
 ## 2026-11-11
 
 - c_l109 (Terlizzi), correzione #19: sostituita la vecchia tabella PHP bloccata con il protocollo POST del nuovo Halley, estrazione con scrape CLI delle prime tre pagine (30 atti). Link degli item ai documenti ufficiali, metadati e tutti gli allegati nella descrizione, GUID anno/numero. Verificati 64 documenti senza cookie; cache con controllo HEAD e rigenerazione dei link scaduti. Test: 11 unitari, pipeline completa, errore senza sovrascrittura, seconda esecuzione live in 15,2 s senza recuperare dettagli e con feed identico, tre link HTTP 200 tramite agent-browser. Chiude #19; verifica CI separata dai test locali.
