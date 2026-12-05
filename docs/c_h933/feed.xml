@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di San Giuseppe Jato</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:082064</category>
     <item>
+      <title>#ORDINANZA DIRIGENZIALE | Pubblicazione numero 23800</title>
+      <description>Istituzione di  Divieto di sosta per tutti i veicoli in corrispondenza dello stallo di sosta di Via Umberto I° n. 67 ed alla ivi installazione di n. 03 vasi in cemento di piante e/o fioriere, dalla data del 05 Dicembre 2026 alla data del 06 Gennaio 2027.</description>
+      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23800</link>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23800</guid>
+    </item>
+    <item>
       <title>#CONVOCAZIONE CONSIGLIO COMUNALE | Pubblicazione numero 23799</title>
       <description>CONVOCAZIONE CONSIGLIO COMUNALE "AVVISOADUNANZA PUBBLICA DEL 09/12/2026.</description>
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23799</link>
@@ -302,13 +309,6 @@
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23759</link>
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23759</guid>
-    </item>
-    <item>
-      <title>#DETERMINA DIRIGENZIALE | Pubblicazione numero 23758</title>
-      <description>Approvazione schema di Convenzione tra il Comune di San Giuseppe Jato  ed il Canile sanitario di "Vaglica Francesca" fino al 31/12/2026 e relativo impegno di spesa.</description>
-      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23758</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23758</guid>
     </item>
   </channel>
 </rss>
