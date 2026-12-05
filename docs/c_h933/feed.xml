@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di San Giuseppe Jato</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:082064</category>
     <item>
+      <title>#CONVOCAZIONE CONSIGLIO COMUNALE | Pubblicazione numero 23799</title>
+      <description>CONVOCAZIONE CONSIGLIO COMUNALE "AVVISOADUNANZA PUBBLICA DEL 09/12/2026.</description>
+      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23799</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23799</guid>
+    </item>
+    <item>
       <title>#ATTO DI LIQUIDAZIONE | Pubblicazione numero 23798</title>
       <description>Liquidazione  a saldo fattura n 4759 del 13-11-2026 beneficiario Quattrocchi Giuseppe</description>
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23798</link>
@@ -302,13 +309,6 @@
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23758</link>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23758</guid>
-    </item>
-    <item>
-      <title>#DETERMINA DIRIGENZIALE | Pubblicazione numero 23757</title>
-      <description>AFFIDAMENTO AI SENSI DELL'ART. 50 COMMA 1 LETT B) DEL DECRETO LEG.VO N. 36/2023, ALLA DITTA SPORT  PREMI  S.N.C. DI DAVI' BENEDETTO E GALLIANI GIUSEPPE , PER  LA FORNITURA DI BANDIERE, BASE E SUPPORTO ASTA.</description>
-      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23757</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23757</guid>
     </item>
   </channel>
 </rss>
