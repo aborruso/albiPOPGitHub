@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ginosa</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:073007</category>
     <item>
+      <title>Ordinanza — n. 3862 — SINDACO</title>
+      <description>Utilizzo temporaneo e straordinario del Palazzetto dello Sport comunale di Via Palatrasio in occasione del II Campionato Italiano FISECAM di Karate (Kata e Kumite) del 6 dicembre 2026. Disposizioni contingenti e urgenti a tutela della pubblica incolumità e della sicurezza dei partecipanti.</description>
+      <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40824</link>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40824</guid>
+    </item>
+    <item>
       <title>Determinazione — n. 3861 — RESPONSABILE VI SETTORE</title>
       <description>Determina di liquidazione Tagore relativa al mese di ottobre 2026- CIG:BD7A4F0FDE</description>
       <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40823</link>
@@ -428,13 +435,6 @@
       <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40765</link>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
       <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40765</guid>
-    </item>
-    <item>
-      <title>Determinazione — n. 3802 — RESPONSABILE VIII SETTORE</title>
-      <description>Accertamento entrate corrispettivi COMIECO per la raccolta differenziata di rifiuti d'imballaggio a base cellulosica, Periodo ottobre 2026</description>
-      <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40764</link>
-      <pubDate>Fri, 27 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=40764</guid>
     </item>
   </channel>
 </rss>
