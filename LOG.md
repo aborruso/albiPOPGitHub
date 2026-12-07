@@ -1,5 +1,9 @@
 # LOG.md
 
+## 2026-12-07
+
+- c_f158 (Messina): workflow rosso il 05/12 e il 06/12 con `jq: Cannot index object with number`. La cella «actions» di ogni riga ha due link (Visualizza Allegato, Apri Dettaglio); una pubblicazione senza allegati ha solo il secondo, `xq` lo restituisce come oggetto invece che come lista e `.td[6].a[-1]` si rompe. Script e workflow erano fermi da agosto: è cambiato il dato, non il codice. Il 07/12 nelle prime 15 pagine dell'albo non c'è più una riga così; riprodotto togliendo un link a una riga dei dati di oggi: stesso errore, alla stessa riga 5093 del file unito del run fallito (una riga con un link in meno accorcia il file di 15 righe, da 5108 a 5093). Ora `(.td[6].a | if type == "array" then .[-1] else . end | ."@href")`. Verificato: output identico sui dati di oggi, 60 voci anche con la riga senza allegato; script completo eseguito con `yq 3.4.3`, `xmltodict 0.13.0` e lo `scrape` del repo.
+
 ## 2026-11-11
 
 - c_l109 (Terlizzi), correzione #19: sostituita la vecchia tabella PHP bloccata con il protocollo POST del nuovo Halley, estrazione con scrape CLI delle prime tre pagine (30 atti). Link degli item ai documenti ufficiali, metadati e tutti gli allegati nella descrizione, GUID anno/numero. Verificati 64 documenti senza cookie; cache con controllo HEAD e rigenerazione dei link scaduti. Test: 11 unitari, pipeline completa, errore senza sovrascrittura, seconda esecuzione live in 15,2 s senza recuperare dettagli e con feed identico, tre link HTTP 200 tramite agent-browser. Chiude #19; verifica CI separata dai test locali.

@@ -72,7 +72,8 @@ idx=0
 jq -r '.html.body.tr[]
  | [
      (.td[3]."#text"),          # descrizione (oggetto)
-     (.td[6].a[-1]."@href"),
+     # link al dettaglio, ultimo della cella: senza allegati resta solo lui e xq lo restituisce come oggetto
+     (.td[6].a | if type == "array" then .[-1] else . end | ."@href"),
      (.td[4]."#text"),
      (.td[0]."#text"),          # numero/registro come title
      (
