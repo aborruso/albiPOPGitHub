@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di San Giuseppe Jato</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:082064</category>
     <item>
+      <title>#ORDINANZA DIRIGENZIALE | Pubblicazione numero 24021</title>
+      <description>Divieto di sosta ed interdizione della circolazione di tutti i veicoli dalle ore 00:00 alle ore 24:00 nei giorni  22 - 23  e 24 Dicembre 2026 in  Via Padre Giovanni Balistreri nel suo tratto compreso tra la Via Archimede e la Via Umberto I° per l'esecuzione di lavori urgenti ed indifferibili.</description>
+      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24021</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24021</guid>
+    </item>
+    <item>
       <title>#ATTO DI LIQUIDAZIONE | Pubblicazione numero 24020</title>
       <description>LIQUIDAZIONE DELLA NOTA DI PAGAMENTO TRASMESSA A QUESTO ENTE PROT. N. 44133 DEL 30/11/2026 A FAVORE DELL'OPERATORE ECONOMICO ING. ANSELMO GIROLAMO, RELATIVO ALL'AFFIDAMENTO DIRETTO DEL SERVIZIO DI COLLAUDO TECNICO AMMINISTRATIVO DEI LAVORI RELATIVI ALL'INTERVENTO "SISTEMAZIONE DEL PIANO VIARIO DELLA STRADA VICINALE FRANZELLA-MANZONI" NEL COMUNE DI SAN GIUSEPPE JATO (PA) ;</description>
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24020</link>
@@ -206,20 +213,6 @@
       <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23994</guid>
     </item>
     <item>
-      <title>#DEPOSITO | Pubblicazione numero 23993</title>
-      <description>AVVISO DI DEPOSITO DI ATTI NELLA CASA DEL COMUNE VEDI ELENCO</description>
-      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23993</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23993</guid>
-    </item>
-    <item>
-      <title>#DEPOSITO | Pubblicazione numero 23992</title>
-      <description>AVVISO DI DEPOSITO DI ATTI NELLA CASA DEL COMUNE VEDI ELENCO</description>
-      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23992</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23992</guid>
-    </item>
-    <item>
       <title>#DETERMINA ARO | Pubblicazione numero 23991</title>
       <description>06-Determinazione Dirigenziale ARO n. 06 del 16/12/2026 con oggetto: Quarta proroga tecnica "Servizio di Spazzamento, raccolta e trasporto allo smaltimento dei rifiuti solidi urbani differenziati ed indifferenziati, compreso quelli assimilati ed altri servizi di igene pubblica all'interno dell'A.R.O  "Jato Ambiente dei Comuni di San Giuseppe iato e San Cipirello", per mese (quattro) dal 01/01/2027 con scadenza 30.04.2027 alla ditta New System SrI con sede a Marsala (TP).</description>
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23991</link>
@@ -309,6 +302,13 @@
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23979</link>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23979</guid>
+    </item>
+    <item>
+      <title>#DETERMINA DIRIGENZIALE | Pubblicazione numero 23978</title>
+      <description>DIRITTI DI ROGITO IN FAVORE DEL SEGRETARIO COMUNALE PER CONTRATTO STIPULATO IN FORMA PUBBLICA   A  NOVEMBRE 2026 - IMPEGNO DI SPESA.</description>
+      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23978</link>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=23978</guid>
     </item>
   </channel>
 </rss>
