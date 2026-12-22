@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Ginosa</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:073007</category>
     <item>
+      <title>Ordinanza — n. 4148 — RESPONSABILE III^ SETTORE</title>
+      <description>Regolamentazione del traffico veicolare nel Centro storico del Comune di Ginosa, ai sensi dell'art.7, comma 9, D. Lgs. 30/04/1992, n.285 (nuovo codice della strada). Zona a Traffico Limitato (ZTL) Centro Storico. Proroga delle Autorizzazioni in scadenza al 31.12.2026.</description>
+      <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41110</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41110</guid>
+    </item>
+    <item>
       <title>Avviso Pubblico — n. 4147 — RESPONSABILE VIII SETTORE</title>
       <description>Procedura abilitativa semplificata (PAS) ARES BLU SRL</description>
       <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41109</link>
@@ -428,13 +435,6 @@
       <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41051</link>
       <pubDate>Fri, 18 Dec 2026 00:00:00 +0000</pubDate>
       <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41051</guid>
-    </item>
-    <item>
-      <title>18/12/2026 — n. 4088 — Recupero del Mercato settimanale del Giovedì di Ginosa. - Giornata del 20/12/2026</title>
-      <description>Ordinanza</description>
-      <link>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41050</link>
-      <pubDate/>
-      <guid>http://www.halleyweb.com/c073007/mc/mc_p_dettaglio.php?id_pubbl=41050</guid>
     </item>
   </channel>
 </rss>
