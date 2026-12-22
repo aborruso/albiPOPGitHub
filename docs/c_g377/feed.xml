@@ -17,6 +17,20 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di Patti</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:083066</category>
     <item>
+      <title>22/12/2026 | Determine Dirigenziali Di Liquidazione</title>
+      <description>RIMBORSO SPESA ALL'ASSOCIAZIONE GEA-ODV</description>
+      <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16354</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16354</guid>
+    </item>
+    <item>
+      <title>22/12/2026 | Concessioni E Permessi Di Costruire</title>
+      <description>AVVISO - RILASCIO PERMESSO A COSTRUIRE N.20 DEL 22/12/2026.</description>
+      <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16353</link>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16353</guid>
+    </item>
+    <item>
       <title>21/12/2026 | Determinazioni Dirigenziali</title>
       <description>Servizio di gestione del Centro di accoglienza per cittadini ucraini  - Proroga tecnica - CIG BE0D63F2E0.</description>
       <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16352</link>
@@ -246,20 +260,6 @@
       <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16320</link>
       <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16320</guid>
-    </item>
-    <item>
-      <title>17/12/2026 | Determine Dirigenziali Di Liquidazione</title>
-      <description>Lavori di Rigenerazione Urbana ed Ambientale del lungomare di Patti Marina e delle vie adiacenti, diretto ad assicurare lo sviluppo armonico del territorio, anche dal punto di vista infrastrutturale e lo sviluppo turistico. Servizi tecnici di architettura ed ingegneria relativi alla redazione del progetto di fattibilità tecnica ed economica.- C.U.P.: C46J22000200009  CIG.: 96675835DE -  Liquidazione Saldo Competenze Tecniche -  Arch. Pierluigi Gammeri</description>
-      <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16319</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16319</guid>
-    </item>
-    <item>
-      <title>17/12/2026 | Determine Dirigenziali Di Liquidazione</title>
-      <description>Lavori di Rigenerazione Urbana ed Ambientale del lungomare di Mongiove, diretto ad assicurare lo sviluppo armonico del territorio, anche dal punto di vista infrastrutturale e lo sviluppo turistico. -  Servizi tecnici di architettura ed ingegneria relativi alla redazione del progetto di fattibilità tecnica ed economica.- C.U.P.: C46J22000210009  - CIG.: 96675846B1 -  Liquidazione Saldo Competenze Tecniche -  Ing. Mauro Genitori</description>
-      <link>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16318</link>
-      <pubDate>Thu, 17 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://portale5.halleysud.it/patti/mc/mc_p_dettaglio.php?id_pubbl=16318</guid>
     </item>
   </channel>
 </rss>
