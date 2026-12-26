@@ -17,6 +17,13 @@
     <category domain="http://albopop.it/specs#channel-category-name">Comune di San Giuseppe Jato</category>
     <category domain="http://albopop.it/specs#channel-category-uid">istat:082064</category>
     <item>
+      <title>#ORDINANZA DIRIGENZIALE | Pubblicazione numero 24048</title>
+      <description>Divieto di sosta ed interdizione della circolazione di tutti i veicoli dalle ore 14:00 alle ore 21:00 nel giorno  di Domenica 27 Dicembre 2026  in  Piazza Falcone e Borsellino nel suo tratto compreso tra l'intersezione con la Via Piana Degli Albanesi e la Via Agrigento.</description>
+      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24048</link>
+      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24048</guid>
+    </item>
+    <item>
       <title>#CONVOCAZIONE CONSIGLIO COMUNALE | Pubblicazione numero 24047</title>
       <description>reintegrazione punto all'o.d.g del consiglio comunale del 28.12.2026</description>
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24047</link>
@@ -302,13 +309,6 @@
       <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24007</link>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24007</guid>
-    </item>
-    <item>
-      <title>#DELIBERA DI GIUNTA COMUNALE | Pubblicazione numero 24006</title>
-      <description>AUTORIZZAZIONE AL PRESIDENTE DELLA DELEGAZIONE TRATTANTE DI PARTE PUBBLICA ALLA SOTTOSCRIZIONE DEFINITIVA DEL CONTRATTO COLLETTIVO DECENTRATO INTEGRATIVO NORMATIVO TRIENNIO 2026/2028 (GIURIDICO 2022/2024 E 2025/2027) E DELL'ACCORDO ECONOMICO PER L'UTILIZZO DEL FONDO RISORSE DECENTRATE ANNO 2026.</description>
-      <link>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24006</link>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_dettaglio.php?id_pubbl=24006</guid>
     </item>
   </channel>
 </rss>
