@@ -36,8 +36,8 @@ jobs:
       id: feed
       continue-on-error: true
       env:
-        SCW_PROXY_TOKEN: ${{ secrets.SCW_PROXY_TOKEN }}
-        SCW_PROXY_URL: ${{ secrets.SCW_PROXY_URL }}
+        FONTI_PROXY_TOKEN: ${{ secrets.FONTI_PROXY_TOKEN }}
+        FONTI_PROXY_URL: ${{ secrets.FONTI_PROXY_URL }}
       run: |-
         export PATH=$PATH:~/bin
         cd ./c_a638
@@ -80,8 +80,8 @@ jobs:
         pip install --user yq
     - name: scarica i dati e crea feed
       env:
-        SCW_PROXY_TOKEN: ${{ secrets.SCW_PROXY_TOKEN }}
-        SCW_PROXY_URL: ${{ secrets.SCW_PROXY_URL }}
+        FONTI_PROXY_TOKEN: ${{ secrets.FONTI_PROXY_TOKEN }}
+        FONTI_PROXY_URL: ${{ secrets.FONTI_PROXY_URL }}
       run: |-
         export PATH=$PATH:~/bin
         cd ./c_a638
