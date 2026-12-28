@@ -178,17 +178,21 @@ def collect(client, cache, limit=30):
                     if not any(d['url'] == url for d in documents):
                         verify_document(url)
                         documents.append({'name': doc['name'], 'url': url})
-                if not documents:
+                # Senza allegati il portale omette l'intera sezione; se c'è ma non si legge, è un errore.
+                if not documents and 'id="allegati"' in detail:
                     raise ValueError(f'Pubblicazione {item["id"]} senza documenti accessibili')
                 recovered += 1
-            item['link'] = documents[0]['url']
+            item['link'] = documents[0]['url'] if documents else LISTING
             item['guid'] = GUID_PREFIX + item['id']
+            attachments = '<p>Nessun documento allegato</p>'
+            if documents:
+                attachments = '<ul>' + ''.join(f'<li><a data-documento="1" href="{escape(d["url"], quote=True)}">{escape(d["name"])}</a></li>' for d in documents) + '</ul>'
             item['description'] = (
                 f'<p>Pubblicazione n. {item["number"]}/{item["id"].split("-")[0]} — '
                 f'dal {item["start"]} al {item["end"]}</p>'
-                f'<p>{escape(item["sender"] or "")} — {escape(item["kind"] or "")}</p><ul>'
-                + ''.join(f'<li><a data-documento="1" href="{escape(d["url"], quote=True)}">{escape(d["name"])}</a></li>' for d in documents)
-                + f'</ul><p><a href="{escape(LISTING, quote=True)}">Albo pretorio del Comune di Terlizzi</a></p>')
+                f'<p>{escape(item["sender"] or "")} — {escape(item["kind"] or "")}</p>'
+                + attachments
+                + f'<p><a href="{escape(LISTING, quote=True)}">Albo pretorio del Comune di Terlizzi</a></p>')
             items.append(item)
             if len(items) == limit:
                 break

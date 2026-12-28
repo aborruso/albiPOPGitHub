@@ -1,5 +1,9 @@
 # LOG.md
 
+## 2026-12-28
+
+- c_l109 (Terlizzi): workflow rosso dalla sera del 24/12 con `Pubblicazione 2026-2683 senza documenti accessibili`. L'atto non ha allegati e lo scraper lo trattava come un errore, bloccando l'intero feed. Senza allegati il portale omette la sezione `id="allegati"` della scheda: ora in quel caso l'item resta nel feed, con link all'elenco dell'albo e nota «Nessun documento allegato». Se la sezione c'è ma non si leggono documenti, resta un errore. Due test nuovi (13 in tutto); prova dal vivo: 30 atti, 2683 incluso.
+
 ## 2026-12-07
 
 - c_f158 (Messina): workflow rosso il 05/12 e il 06/12 con `jq: Cannot index object with number`. La cella «actions» di ogni riga ha due link (Visualizza Allegato, Apri Dettaglio); una pubblicazione senza allegati ha solo il secondo, `xq` lo restituisce come oggetto invece che come lista e `.td[6].a[-1]` si rompe. Script e workflow erano fermi da agosto: è cambiato il dato, non il codice. Il 07/12 nelle prime 15 pagine dell'albo non c'è più una riga così; riprodotto togliendo un link a una riga dei dati di oggi: stesso errore, alla stessa riga 5093 del file unito del run fallito (una riga con un link in meno accorcia il file di 15 righe, da 5108 a 5093). Ora `(.td[6].a | if type == "array" then .[-1] else . end | ."@href")`. Verificato: output identico sui dati di oggi, 60 voci anche con la riga senza allegato; script completo eseguito con `yq 3.4.3`, `xmltodict 0.13.0` e lo `scrape` del repo.

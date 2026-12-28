@@ -5,7 +5,7 @@ import unittest
 from unittest.mock import patch
 import xml.etree.ElementTree as ET
 
-from fetch_halley import parse_cards, collect, read_cache, verify_document, BASE
+from fetch_halley import parse_cards, collect, read_cache, verify_document, BASE, LISTING
 
 CARD = '''<div class="card"><div class="category-top"><span>Pubblicazione n. 2293</span></div>
 <a onclick="MC02('1')"><h5>Viabilità &amp; lavori</h5></a>
@@ -76,6 +76,25 @@ class HalleyTest(unittest.TestCase):
         client = Client()
         original = client.post
         client.post = lambda f, **kw: '<h1>Pubblicazione n. 999/2026</h1>' if f == 'MC02' else original(f, **kw)
+        with self.assertRaises(ValueError):
+            collect(client, {})
+
+    def test_act_without_attachments_links_to_listing(self):
+        client = Client()
+        original = client.post
+        client.post = lambda f, **kw: '<h1>Pubblicazione n. 2293/2026</h1>' if f == 'MC02' else original(f, **kw)
+        items = collect(client, {})
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['link'], LISTING)
+        self.assertEqual(items[0]['guid'], 'urn:albopop:c_l109:2026-2293')
+        self.assertIn('Nessun documento allegato', items[0]['description'])
+        self.assertNotIn('<ul>', items[0]['description'])
+
+    def test_unreadable_attachments_section_is_an_error(self):
+        client = Client()
+        original = client.post
+        detail = '<h1>Pubblicazione n. 2293/2026</h1><section id="allegati"><a href="#">Nuovo.pdf</a></section>'
+        client.post = lambda f, **kw: detail if f == 'MC02' else original(f, **kw)
         with self.assertRaises(ValueError):
             collect(client, {})
 
