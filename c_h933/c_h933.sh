@@ -49,11 +49,38 @@ output="$folder"/../docs/"$iPA"
 # URL delle pagine dell'albo, da completare con il numero di pagina
 URLPag="https://servizi.comune.sangiuseppejato.pa.it/sgjato/mc/mc_p_ricerca.php?multiente=sgjato&multiente=sgjato&multiente=sgjato&pag="
 
-# Verifica la raggiungibilità del sito dell'albo. Serve -k perché dal
-# rinnovo del 27/07/2026 il server non invia il certificato intermedio
-# (Actalis) e la catena non si chiude
+# Scarica una pagina e stampa il codice HTTP. La fonte non risponde ad alcuni
+# IP dei runner GitHub: se la connessione diretta fallisce si passa dal proxy
+# di download indicato nei secret FONTI_PROXY_URL e FONTI_PROXY_TOKEN.
+# Serve -k perché dal rinnovo del 27/07/2026 il server non invia il
+# certificato intermedio (Actalis) e la catena non si chiude.
+# Va chiamata dentro $(...): così "set +x", che tiene indirizzo e token del
+# proxy fuori dal log, vale solo qui.
+via="diretto"
+scarica() {
+  { set +x; } 2>/dev/null
+  local url="$1" out="$2" code="000"
+  if [ "$via" = "diretto" ]; then
+    code=$(curl -s -L -k --connect-timeout 20 --max-time 60 \
+      -o "$out" -w "%{http_code}" "$url" || true)
+  fi
+  if [ "$code" != "200" ] && [ -n "${FONTI_PROXY_URL:-}" ]; then
+    code=$(curl -s -G --max-time 75 --retry 2 -D "$folder"/rawdata/headers \
+      -H "X-Proxy-Token: ${FONTI_PROXY_TOKEN}" --data-urlencode "url=${url}" \
+      -o "$out" -w "%{http_code}" "$FONTI_PROXY_URL" || true)
+    echo "fetch via proxy: ${code} $(grep -i '^x-proxy-error:' "$folder"/rawdata/headers 2>/dev/null | tail -1 | tr -d '\r' || true)" >&2
+  fi
+  echo "$code"
+}
+
+# Verifica la raggiungibilità del sito dell'albo; se non risponde, tutte le
+# pagine passano dal proxy, senza riprovare ogni volta la connessione diretta
 code=$(curl -s -L -k --connect-timeout 20 --max-time 60 \
   -o /dev/null -w "%{http_code}" "${URLPag}0" || true)
+if [ "$code" != "200" ]; then
+  via="proxy"
+  code=$(scarica "${URLPag}0" "$folder"/rawdata/prova.html)
+fi
 
 if [ "$code" != "200" ]; then
   echo "Errore: sito dell'albo non raggiungibile (codice $code)" >&2
@@ -89,8 +116,7 @@ fi
 # certificato, che qui è incompleta lato server. La data è quella di inizio
 # pubblicazione: td[3] contiene il numero di registro generale, non una data
 for i in {0..5}; do
-  code=$(curl -s -L -k --connect-timeout 20 --max-time 60 \
-    -o "$folder"/rawdata/albo_"$i".html -w "%{http_code}" "${URLPag}${i}" || true)
+  code=$(scarica "${URLPag}${i}" "$folder"/rawdata/albo_"$i".html)
   if [ "$code" != "200" ]; then
     echo "Errore: download della pagina $i fallito (codice $code)" >&2
     exit 1
