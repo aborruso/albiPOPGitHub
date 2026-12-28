@@ -2,6 +2,7 @@
 
 ## 2026-12-28
 
+- c_a965 (Bondeno): feed fermo dal 30/11, connessioni in timeout dai runner GitHub in tutti gli ultimi 42 run. La pagina ora si scarica con curl, in modo diretto e poi via proxy (`FONTI_PROXY_URL`, `FONTI_PROXY_TOKEN`), e rsspls legge il file locale. Corretti anche gli accenti: la fonte è in iso-8859-1 e nei titoli uscivano caratteri rotti. Un feed senza atti o con link locali non viene pubblicato.
 - c_l109 (Terlizzi): workflow rosso dalla sera del 24/12 con `Pubblicazione 2026-2683 senza documenti accessibili`. L'atto non ha allegati e lo scraper lo trattava come un errore, bloccando l'intero feed. Senza allegati il portale omette la sezione `id="allegati"` della scheda: ora in quel caso l'item resta nel feed, con link all'elenco dell'albo e nota «Nessun documento allegato». Se la sezione c'è ma non si leggono documenti, resta un errore. Due test nuovi (13 in tutto); prova dal vivo: 30 atti, 2683 incluso.
 
 ## 2026-12-07
