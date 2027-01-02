@@ -2,7 +2,7 @@
 
 Obiettivo: pubblicare solo l'ultimo feed di ogni albo, aggiornato solo se lo script ha funzionato, senza cambiare gli URL pubblici. Issue [#11](https://github.com/aborruso/albiPOPGitHub/issues/11).
 
-- [ ] Fase 1: `risorse/pubblica_feed.sh`, branch `gh-pages`, prova su cdtdr → verifica: feed identico a quello online, un solo commit.
+- [x] Fase 1: `risorse/pubblica_feed.sh`, branch `gh-pages`, prova su cdtdr → verifica: feed identico a quello online, un solo commit. Esito 2027-01-02, run 53328755926: 21 atti, identico a `master` e al sito, `gh-pages` con un solo commit.
 - [ ] Fase 2: agganciare gli altri albi, a gruppi; c_l109 e c_f284 rileggono il feed precedente e devono prenderlo da `gh-pages` → verifica: run verdi.
 - [ ] Fase 3: riallineare `gh-pages` a `docs/`, poi spostare la sorgente di Pages su `gh-pages` → verifica: tutti gli URL di oggi rispondono con lo stesso contenuto. Ritorno: rimettere `master`, `/docs`.
 - [ ] Fase 4: togliere da `master` la cartella `docs/` e i commit automatici dei feed.
