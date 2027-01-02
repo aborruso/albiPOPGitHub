@@ -45,25 +45,51 @@ mkdir -p "$folder"/../docs/"$iPA"
 # imposta la cartella di output esposta sul web
 output="$folder"/../docs/"$iPA"
 
+# URL delle pagine dell'albo, da completare con il numero di pagina
+URLPag="https://servizionline.comune.terredelreno.fe.it/mc/mc_p_ricerca.php?&pag="
+
+# Scarica una pagina e stampa il codice HTTP. La fonte spesso non risponde ai
+# runner GitHub: se la connessione diretta fallisce si passa dal proxy di
+# download indicato nei secret FONTI_PROXY_URL e FONTI_PROXY_TOKEN.
+# Va chiamata dentro $(...): così "set +x", che tiene indirizzo e token del
+# proxy fuori dal log, vale solo qui.
+via="diretto"
+scarica() {
+  { set +x; } 2>/dev/null
+  local url="$1" out="$2" code="000"
+  if [ "$via" = "diretto" ]; then
+    code=$(curl -s -k -L --connect-timeout 20 --max-time 60 --compressed \
+      -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0' \
+      -o "$out" -w "%{http_code}" "$url" || true)
+    echo "fetch diretto: ${code}" >&2
+  fi
+  if [ "$code" != "200" ] && [ -n "${FONTI_PROXY_URL:-}" ]; then
+    code=$(curl -s -G --max-time 75 --retry 2 -D "$folder"/rawdata/headers \
+      -H "X-Proxy-Token: ${FONTI_PROXY_TOKEN}" --data-urlencode "url=${url}" \
+      -o "$out" -w "%{http_code}" "$FONTI_PROXY_URL" || true)
+    echo "fetch via proxy: ${code} $(grep -i '^x-proxy-error:' "$folder"/rawdata/headers 2>/dev/null | tail -1 | tr -d '\r' || true)" >&2
+  fi
+  echo "$code"
+}
+
+# se la connessione diretta non va, tutte le pagine passano dal proxy senza
+# ritentarla ogni volta
+code=$(curl -s -L -k --connect-timeout 20 --max-time 60 \
+  -o /dev/null -w "%{http_code}" "${URLPag}0" || true)
+if [ "$code" != "200" ]; then
+  via="proxy"
+fi
+
 # Scarica le prime 3 pagine per catturare più pubblicazioni
 for page in 0 1 2; do
-  URLPaginata="https://servizionline.comune.terredelreno.fe.it/mc/mc_p_ricerca.php?&pag=$page"
-
-  # estrai codici di risposta HTTP dell'albo per ogni pagina
-  code=$(curl -s -k -L --max-time 30 --retry 5 --retry-delay 10 --retry-all-errors -H 'User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:126.0) Gecko/20100101 Firefox/126.0' -o /dev/null -w "%{http_code}" "$URLPaginata") || code="000"
-
-  # se il server risponde scarica la pagina
-  if [ $code -eq 200 ]; then
-    echo "Scaricando pagina $page..."
-    curl -kL --retry 5 --retry-delay 10 --retry-all-errors "$URLPaginata" >"$folder"/tmp_page_$page.html
-
-    # Estrai i dati da questa pagina e aggiungi al file temporaneo
-    if [ -s "$folder"/tmp_page_$page.html ]; then
-      <"$folder"/tmp_page_$page.html scrape -be '//tbody/tr' | xq -c '.html.body.tr[]|{titolo:.td[1].a.div."#text",url:.td[1].a."@href",data:.td[4].div[0]}' >>"$folder"/rawdata/"$iPA"_temp_page_$page.json 2>/dev/null || true
-    fi
-  else
-    echo "Pagina $page non raggiungibile (codice: $code)"
+  code=$(scarica "${URLPag}${page}" "$folder"/tmp_page_$page.html)
+  if [ "$code" != "200" ]; then
+    echo "Errore: download della pagina $page fallito (codice $code), feed non aggiornato" >&2
+    exit 1
   fi
+
+  # Estrai i dati da questa pagina e aggiungi al file temporaneo
+  <"$folder"/tmp_page_$page.html scrape -be '//tbody/tr' | xq -c '.html.body.tr[]|{titolo:.td[1].a.div."#text",url:.td[1].a."@href",data:.td[4].div[0]}' >>"$folder"/rawdata/"$iPA"_temp_page_$page.json 2>/dev/null || true
 done
 
 # Combina tutti i file JSON delle pagine in un unico file
@@ -71,6 +97,12 @@ cat "$folder"/rawdata/"$iPA"_temp_page_*.json 2>/dev/null | jq -s 'flatten | uni
 
 # Pulizia file temporanei
 rm -f "$folder"/tmp_page_*.html "$folder"/rawdata/"$iPA"_temp_page_*.json
+
+# Mai svuotare il feed: se non è stato estratto nulla, meglio fallire
+if [ "$(jq length "$folder"/rawdata/"$iPA"_temp.json)" -eq 0 ]; then
+  echo "Errore: nessun atto estratto dall'albo, feed non aggiornato" >&2
+  exit 1
+fi
 
 # Processa il JSON con mlr per creare il feed
 mlr <"$folder"/rawdata/"$iPA"_temp.json --j2c \

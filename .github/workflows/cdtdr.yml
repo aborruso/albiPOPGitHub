@@ -29,6 +29,8 @@ jobs:
     - name: scarica i dati e crea feed
       env:
         SUPER_SECRET: ${{ secrets.IFTTT }}
+        FONTI_PROXY_URL: ${{ secrets.FONTI_PROXY_URL }}
+        FONTI_PROXY_TOKEN: ${{ secrets.FONTI_PROXY_TOKEN }}
       run: |-
         export PATH=$PATH:~/bin:~/.local/bin
         cd ./cdtdr
