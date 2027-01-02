@@ -2,6 +2,7 @@
 
 ## 2027-01-02
 
+- c_g377 (Patti): 5 run falliti su 54 dal 30/11, isolati, con timeout di oltre due minuti alla prima connessione dal runner GitHub. Aggiunti limiti di tempo a curl e riserva via proxy (`FONTI_PROXY_URL`, `FONTI_PROXY_TOKEN`) come in c_h933; il sito è stato aggiunto a quelli ammessi dal proxy, prova da runner con proxy forzato: 35 atti, feed identico. Se il sito non risponde 200 lo script ora termina con errore: prima, con un 403, il workflow restava verde e il feed fermo.
 - c_l109 (Terlizzi): workflow rosso dalla sera del 31/12 con `Dettaglio non corrispondente alla pubblicazione 2027-2729`. L'atto è il 2729/2026 ma la pubblicazione parte dal 01/01/2027: l'elenco non riporta l'anno del numero e lo scraper lo ricavava dalla data. Ora l'anno viene dalla scheda (o dal feed precedente, per gli atti già noti) e può essere quello della data o il precedente; ogni altro caso resta un errore. Un test nuovo (14 in tutto).
 
 ## 2026-12-28
