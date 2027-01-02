@@ -47,3 +47,5 @@ jobs:
         timestamp=$(date --iso-8601=seconds)
         git commit -m "cdtdr, Terre del Reno: ${timestamp}" || exit 0
         git push
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh cdtdr
