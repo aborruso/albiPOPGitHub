@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule" version="2.0">
+  <channel>
+    <creativeCommons:license>http://creativecommons.org/licenses/by/3.0/</creativeCommons:license>
+    <title>AlboPOP del comune di Aci Castello</title>
+    <description>L'albo pretorio POP è una versione dell'albo pretorio del tuo comune, che puoi seguire in modo più comodo.</description>
+    <link>https://aborruso.github.io/albiPOPGitHub/c_a026/feed.xml</link>
+    <atom:link rel="self" href="https://aborruso.github.io/albiPOPGitHub/c_a026/feed.xml" type="application/rss+xml"/>
+    <docs>https://albopop.it/comune/aci_castello/</docs>
+    <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
+    <category domain="http://albopop.it/specs#channel-category-municipality">Aci Castello</category>
+    <category domain="http://albopop.it/specs#channel-category-province">Catania</category>
+    <category domain="http://albopop.it/specs#channel-category-region">Sicilia</category>
+    <category domain="http://albopop.it/specs#channel-category-latitude">37.554908</category>
+    <category domain="http://albopop.it/specs#channel-category-longitude">15.146427</category>
+    <category domain="http://albopop.it/specs#channel-category-country">Italia</category>
+    <category domain="http://albopop.it/specs#channel-category-name">Comune di Aci Castello</category>
+    <category domain="http://albopop.it/specs#channel-category-uid">istat:087002</category>
+    <item>
+      <title>Atto numero 2026/136</title>
+      <description>REVOCA ORDINANZA SINDACALE N.99 DEL 07/05/2025 - DIVIETO DI BALNEAZIONE TEMPORANEO NEL TRATTO DI MARE INDIVIDUATO CON ID. IT019087002003, SCARDAMIANO A SEGUITO SVERSAMENTO DALL'IMPIANTO DI SOLLEVAMENTO REFLUI FOGNARI.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660410</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660410</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1096</title>
+      <description>VOLTURA E RINNOVO PASSO CARRABILE CONCESSIONE N. 125 VIA LEOPOLDA, 57.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660407</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660407</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1095</title>
+      <description>RILASCIO AMPLIAMENTO CONCESSIONE PERMANENTE OCCUPAZIONE SUOLO PUBBLICO PER POSA PEDANA, TAVOLI, SEDIE ED ALTRI ARREDI PER LOCALE DI SOMMINISTRAZIONE DENOMINATO "BIRRERIA MALTO" SITO IN VIA IV NOVEMBRE N. 1/3</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660404</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660404</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/135</title>
+      <description>ISTITUZIONE DEL DIVIETO DI SOSTA CON RIMOZIONE COATTA DAL 18 AL 25 GIUGNO E IL 1 LUGLIO 2026 PRESSO LO SCALO DI ALAGGIO PER I FESTEGGIAMENTI IN ONORE DI SAN GIOVANNI BATTISTA</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660402</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660402</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1094</title>
+      <description>VOLTURA PASSO CARRABILE CONCESSIONE N. 178 VIA LEOPOLDA N. 41.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660254</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660254</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1093</title>
+      <description>AUTORIZZAZIONE ALLA TUMULAZIONE DELLA SALMA DI DI SALVO EMILIA DECEDUTA IL 03/06/2026, NEL LOCULO CIMITERIALE N. 23, 1^ FILA EL COLOMBARIO "D". FASCICOLO CIMITERIALE: LOC.N.23-COLOMB. D</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660210</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660210</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/134</title>
+      <description>ATTIVAZIONE IN MODALITÀ SANZIONATORIA DEGLI IMPIANTI DI CONTROLLO ELETTRONICO DEGLI ACCESSI NELLA ZONA A TRAFFICO LIMITATO (Z.T.L.) DENOMINATA ACITREZZA CENTRO DAL 19/06/2026 AL 30/08/2026 NEI GIORNI DI VENERDÌ, SABATO E DOMENICA DALLE ORE 21:30 ALLE ORE 04:00</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660208</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660208</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1092</title>
+      <description>RETTIFICA PARZIALE DELLA DETERMINAZIONE DI AREA 4_N N. 138 DEL 29/05/2026 R.G. 969/2026 AGGIUDICAZIONE DEFINITIVA DELLA PROCEDURA AI SENSI DELL’ART. 50 COMMA 1 LETT. “C” PER I LAVORI DI “REALIZZAZIONE DI SOLARIUM LUNGO LA COSTA DEL TERRITORIO COMUNALE IN ACI CASTELLO, ACI TREZZA E CANNIZZARO” - CUP H25B23000020004 CIG: BB87D0B549</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660205</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660205</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1091</title>
+      <description>LIQUIDAZIONE FATTURA PER IL SERVIZIO DI NOLEGGIO DI N. 3 STAMPANTI LASER MULTIFUNZIONE IN DOTAZIONE ALL'AREA I E VII – MESI DI MARZO, APRILE E MAGGIO 2026 - CIG: ZDE3B30E6B</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660202</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2660202</guid>
+    </item>
+    <item>
+      <title>Atto numero 0/0</title>
+      <description>ELENCO IRR. N° 04 DEL 17/06/2026 AVVISO DEPOSITO ATTI PRESSO LA CASA COMUNALE PER IRREPERIBILITA'.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659988</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659988</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/29310</title>
+      <description>CONCESSIONE/AUTORIZZAZIONE EDILIZIA IN SANATORIA N.10554 DEL 29/05/2026. PRATICA N.48/C</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659906</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659906</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1090</title>
+      <description>CONTRIBUTI PER L’ABBATTIMENTO DELLA SPESA PER LA RETTA DELLA MENSA SCOLASTICA, SOSTENUTA DALLE FAMIGLIE CON BAMBINI 3/6 ANNI RESIDENTI, CHE HANNO FREQUENTATO LA SCUOLA DELL’INFANZIA STATALE A.S. 2025/2026 - FONDO NAZIONALE PER IL SISTEMA INTEGRATO DI EDUCAZIONE E ISTRUZIONE A SUPPORTO DEL PIANO DI AZIONE PLURIENNALE PREVISTO DAL D. L.GS N. 65/2017 -.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659295</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659295</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1089</title>
+      <description>LIQUIDAZIONE - ADESIONE ALLA CONVENZIONE CONSIP PER ACQUISTO DI N 6 MONITOR - PC DESKTOP, WORKSTATION E MONITOR 4 - LOTTO 6 - MONITOR PROFESSIONALI AD ELEVATE PRESTAZIONI - DETERMINA A CONTRARRE -. C.I.G. CONVENZIONE B3314D597E - C.I.G. DERIVATO B9DB570895</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659292</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659292</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1088</title>
+      <description>RIMBORSO QUOTA ANNUALE DI ISCRIZIONE ALL'ALBO PROFESSIONALE ORDINE ASSISTENTI SOCIALI PER L'ANNO 2026 – ASSISTENTE SOCIALE [OMISSIS].</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659262</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659262</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1087</title>
+      <description>LIQUIDAZIONE FATTURA N°10/PA DITTA ZUTEC S.R.L. - PAGAMENTO BADGE ANNO 2026 – CIG B9A71F7467</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659259</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659259</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/29168</title>
+      <description>AVVISO ESTUMULAZIONE LOC. N.93/H. DEFUNTA: DE LUCA GRAZIA.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659167</link>
+      <pubDate>Wed, 17 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659167</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1086</title>
+      <description>INTEGRAZIONE LIQUIDAZIONE INDENNITÀ SERVIZIO ESTERNO P.L. – ANNO 2025;</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659059</link>
+      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659059</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/1085</title>
+      <description>RINNOVO TRIENNALE (2026-2028) DELLA FORNITURA DEL SERVIZIO DI MANTENIMENTO, AGGIORNAMENTO E ASSISTENZA DELL’INFRASTRUTTURA SERVER CLOUD - LIQUIDAZIONE ANNO (2026) - CIG: BB3C50A4F0</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659034</link>
+      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2659034</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/170</title>
+      <description>RICORSO DINANZI ALLA CORTE DI GIUSTIZIA TRIBUTARIA DI PRIMO GRADO DI CATANIA PROMOSSO CONTRO IL COMUNE DI ACI CASTELLO RGR N. 3036/2025. COSTITUZIONE IN GIUDIZIO E NOMINA LEGALE.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2658910</link>
+      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2658910</guid>
+    </item>
+    <item>
+      <title>Atto numero 2026/169</title>
+      <description>RICORSO DINANZI ALLA CORTE DI GIUSTIZIA TRIBUTARIA DI PRIMO GRADO DI CATANIA PROMOSSO CONTRO IL COMUNE DI ACI CASTELLO RGR N. 1501/2025. COSTITUZIONE IN GIUDIZIO E NOMINA LEGALE.</description>
+      <link>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2658907</link>
+      <pubDate>Tue, 16 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>http://trasparenza.comune.acicastello.ct.it/web/trasparenza/albo-pretorio/-/papca/display/2658907</guid>
+    </item>
+  </channel>
+</rss>

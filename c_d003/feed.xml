@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule" version="2.0">
+  <channel>
+    <creativeCommons:license>http://creativecommons.org/licenses/by/3.0/</creativeCommons:license>
+    <title>AlboPOP del comune di Cori</title>
+    <description>L'albo pretorio POP è una versione dell'albo pretorio del tuo comune, che puoi seguire in modo più comodo.</description>
+    <link>https://aborruso.github.io/albiPOPGitHub/c_d003/feed.xml</link>
+    <atom:link rel="self" href="https://aborruso.github.io/albiPOPGitHub/c_d003/feed.xml" type="application/rss+xml"/>
+    <docs>https://albopop.it/comune/cori/</docs>
+    <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
+    <category domain="http://albopop.it/specs#channel-category-municipality">Cori</category>
+    <category domain="http://albopop.it/specs#channel-category-province">Latina</category>
+    <category domain="http://albopop.it/specs#channel-category-region">Lazio</category>
+    <category domain="http://albopop.it/specs#channel-category-latitude">41.643171</category>
+    <category domain="http://albopop.it/specs#channel-category-longitude">12.915165</category>
+    <category domain="http://albopop.it/specs#channel-category-country">Italia</category>
+    <category domain="http://albopop.it/specs#channel-category-name">Comune di Cori</category>
+    <category domain="http://albopop.it/specs#channel-category-uid">istat:059006</category>
+    <item>
+      <title>AFFIDAMENTO DEL SERVIZIO DI ADESIONE ALLO STATO CIVILE DIGITALE (ANSC) (DETERMINA/2025/275/08-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 42)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5904&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5904&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - COOPERATIVA SOCIALE SACRA FAMIGLIA ONLUS 31-03-2025/FATTPA 17_25 (2025.01.245) (DETERMINA/2025/273/08-04-2025)(AREA 2 - WELFARE - 91)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5903&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5903&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - LA CASA DEL SOLE ONLUS 01-04-2025/FATTPA 27_25 (2025.01.242) (DETERMINA/2025/271/08-04-2025)(AREA 2 - WELFARE - 90)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5902&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5902&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - IL CAVALLINO FELICE 01-04-2025/37 (2025.01.241) (DETERMINA/2025/270/08-04-2025)(AREA 2 - WELFARE - 89)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5901&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5901&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>SUBIMPEGNO PER EMERGENZA ABITATIVA NUCLEO FAMILIARE A FAVORE PINOCCHIO SRL. (DETERMINA/2025/274/08-04-2025)(AREA 2 - WELFARE - 92)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5900&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5900&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - COOPERATIVA ARFARÒ 31-03-2025/20/2025 (2025.01.240) (DETERMINA/2025/269/08-04-2025)(AREA 2 - WELFARE - 88)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5899&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5899&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - UTOPIA 2000 01-04-2025/35/PA (2025.01.239) (DETERMINA/2025/268/08-04-2025)(AREA 2 - WELFARE - 87)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5898&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5898&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - ALFEI MICHAEL - ENI 02-04-2025/2025/FE54021/663 (2025.01.234) (DETERMINA/2025/265/08-04-2025)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 46)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5897&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5897&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>REFERENDUM 2025 - IMPEGNO PER SERVIZIO DI MONTAGGIO E SMONTAGGIO SPAZI PER LA PROPAGANDA ELETTORALE, ALLESTIMENTO E PULIZIA SEGGI ELETTORALI - CIG : B641243D60 (DETERMINA/2025/264/08-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 41)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5896&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5896&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>CARTE D' IDENTITA' ELETTRONICHE - LIQUIDAZIONE DI SPESA DEI DIRITTI RISCOSSI PER EMISSIONE N.395 CIE DAL 01-01-2025 AL 31-03-2025 (DETERMINA/2025/263/08-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 40)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5895&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5895&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE USI CIVICI DITTA GASBARRA MARIA PAOLA E LORIS (DETERMINA/2025/262/08-04-2025)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 45)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5894&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 08 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5894&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>PUBBLICAZIONE MATRIMONIO RIFERITA A ANELLO RAPONI E YIRELYS MAYET TORRES</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5893&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Mon, 07 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5893&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO PER LAVORO IN REGIME DI STRAORDINARIO PERSONALE AREA V AFFARI GENERALI SERVIZI DI STAFF (DETERMINA/2025/259/04-04-2025)(AREA 5 - AFFARI GENERALI - 37)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5892&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Mon, 07 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5892&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO ACQUISTO PRONTUARI PER CONTESTAZIONI AL CDS (DETERMINA/2025/258/04-04-2025)(AREA 3- POLIZIA MUNICIPALE - 40)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5891&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Sat, 05 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5891&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>PREDISPOSIZIONE CONTABILITA' ECONOMICO PATRIMONIALE RENDICONTO 2024 (DETERMINA/2025/260/04-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 39)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5890&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5890&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - TELEIMPIANTI SRL 04-03-2025/2824 (2025.01.186) (DETERMINA/2025/257/04-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 38)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5889&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5889&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>CARTE D' IDENTITA' ELETTRONICHE - IMPEGNO DI SPESA DEI DIRITTI RISCOSSI PER EMISSIONE N. 395 CIE DAL 01.01.2025 AL 31.03.2025 (DETERMINA/2025/256/04-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 37)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5888&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5888&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>REFERENDUM 2025 - COSTITUZIONE UFFICIO ELETTORALE COMUNALE ED AUTORIZZAZIONE AL PERSONALE AD ESEGUIRE LAVORO STRAORDINARIO (DETERMINA/2025/255/04-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 36)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5887&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5887&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE SPESE VOLO A CRACOVIA PER AMMINISTRATORI IN OCCASIONE VIAGGIO AD OSWIECIM GIORNATA DELLA MEMORIA 2025 (DETERMINA/2025/253/03-04-2025)(AREA 2 - WELFARE - 85)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5886&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5886&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - PRO LOCO CORI 03-01-2025/1 (2025.01.229) (DETERMINA/2025/254/03-04-2025)(AREA 2 - WELFARE - 86)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5885&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Fri, 04 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5885&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE DI SPESA RELATIVO AL SINISTRO N. 004-2022-11 DEL 22.03.2022 (DETERMINA/2025/252/02-04-2025)(AREA 5 - AFFARI GENERALI - 36)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5884&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5884&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>ISTITUZIONE DIVIETO DI SOSTA E DI TRANSITO IN PIAZZA DELLA CROCE LATO CONAD PER LAVORI DI PAVIMENTAZIONE DAL 07 APRILE 2025 E FINO AL TERMINE DELL'INTERVENTO (ORDIRESP/2025/15/03-04-2025)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5883&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5883&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>PUBBLICAZIONE ANNO 2025 NRO.3 UFFICIO UFFICIO DI STATO CIVILE GIULIA RIFERITA A VINCENZO MUSELLA E GIOVANNA SOMMELLA</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5882&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Thu, 03 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5882&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - PETROCCIONE ALDO 13-01-2025/FPA 1/25 (2025.01.176) (DETERMINA/2025/248/02-04-2025)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 43)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5881&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5881&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - AMBIENTE &amp; RISORSE S.R.L. 28-02-2025/I000115 (2025.01.192) (DETERMINA/2025/242/02-04-2025)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 42)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5880&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5880&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>ART. 143 C.P.C. DEPOSITO ELENCO N. 000598888 PROT. 6520 DEL 02.04.2025</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5879&amp;curArchivio=S&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5879&amp;curArchivio=S&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - VETERINARIA PACIFICO 07-03-2025/44/FT.PA (2025.01.219) (DETERMINA/2025/251/02-04-2025)(AREA 3- POLIZIA MUNICIPALE - 39)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5878&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5878&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - VETERINARIA PACIFICO 07-03-2025/43/FT.PA (2025.01.218) (DETERMINA/2025/250/02-04-2025)(AREA 3- POLIZIA MUNICIPALE - 38)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5877&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5877&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - ABACO S.P.A. 10-03-2025/2025140001624 (2025.01.191) (DETERMINA/2025/244/02-04-2025)(AREA 3- POLIZIA MUNICIPALE - 37)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5876&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5876&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - CALICIOTTI BUS S.R.L. 05-03-2025/14 (2025.01.190) (DETERMINA/2025/241/02-04-2025)(AREA 3- POLIZIA MUNICIPALE - 36)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5875&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5875&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - BIORISTORO ITALIA SRL 12-03-2025/301 (2025.01.201) (DETERMINA/2025/249/02-04-2025)(AREA 2 - WELFARE - 84)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5874&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5874&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>ISTITUZIONE DIVIETO DI SOSTA E SENSO UNICO ALTERNATO S.P. SAN NICOLA PER LAVORI DI RISANAMENTO RETI IDRICHE ACQUALATINA DAL 07 APRILE 2025 E FINO AL TERMINE DELL'INTERVENTO (ORDIRESP/2025/14/02-04-2025)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5873&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5873&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - CASA FAMIGLIA EMMANUEL - PROVINCIA ROMANA DELLE FIGLIE DELLA CARITÀ DI SAN VINCENZO DE' PAOLI - 03-03-2025/4 (2025.01.194) (DETERMINA/2025/246/02-04-2025)(AREA 2 - WELFARE - 82)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5872&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5872&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURE - BELGECA 05-02-2015/154/2015-154 (2015.01.107) - BELGECA 12-03-2015/288/2015-288 (2015.01.199) - BELGECA 19-05-2015/PA-7/2015-PA-7 (2015.01.410) - BELGECA 05-06-2015/PA-20/2015-PA-20 (2015.01.471) - BELGECA 25-06-2015/PA-35/2015-PA-35 (2015.01.622) - BELGECA 18-07-2015/PA-48/2015-PA-48 (2015.01.741) (DETERMINA/2025/245/02-04-2025)(AREA 2 - WELFARE - 81)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5871&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5871&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - IL CAVALLINO FELICE 07-03-2025/34 (2025.01.193) (DETERMINA/2025/243/02-04-2025)(AREA 2 - WELFARE - 80)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5870&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5870&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - COOPERATIVA ARFARÒ 10-03-2025/15/2025 (2025.01.196) (DETERMINA/2025/247/02-04-2025)(AREA 2 - WELFARE - 83)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5869&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5869&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURE - ITALIAN HOSPITAL GROUP SPA 02-01-2025/Z-73 (2025.01.187) - ITALIAN HOSPITAL GROUP SPA 01-10-2024/Z-1163 (2025.01.188) - ITALIAN HOSPITAL GROUP SPA 04-11-2024/Z-1282 (2025.01.189) (DETERMINA/2025/240/02-04-2025)(AREA 2 - WELFARE - 79)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5868&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5868&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - RI.CA. S.R.L. 28-02-2025/3/85 (2025.01.182) (DETERMINA/2025/239/02-04-2025)(AREA 2 - WELFARE - 78)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5867&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5867&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>SUBIMPEGNO DI SPESA CONTRIBUTO REGIONALE DI CUI ALL' AVVISO PUBBLICO DEDICATO AI COMUNI DEL LAZIO, AI MUNICIPI DEL COMUNE DI ROMA, ENTI GESTORI DELLE RISERVE E DEI PARCHI REGIONALI PER LE MANIFESTAZIONI DA REALIZZARE NEL TERRITORIO DELLA REGIONE LAZIO NEL PERIODO INTERCORRENTE TRA IL 01 DICEMBRE 2024 E IL 7 GENNAIO 2025 CUP J69I24002240002CIG B51C639934 (DETERMINA/2025/237/01-04-2025)(AREA 2 - WELFARE - 77)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5866&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5866&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO DI SPESA PER APPENDICE ASSICURATIVA PER GESTIONE PRESTITO OPERE D'ARTE POLIZZA MUSEO. (DETERMINA/2025/238/02-04-2025)(AREA 5 - AFFARI GENERALI - 35)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5865&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5865&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - BELLARDI PIERLUIGI 25-03-2025/20/001 (2025.01.221) (DETERMINA/2025/235/01-04-2025)(AREA 5 - AFFARI GENERALI - 34)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5864&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Wed, 02 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5864&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - RIDA AMBIENTE 31-03-2025/000227 (2025.01.226) (DETERMINA/2025/236/01-04-2025)(AREA 6 - AREA TECNICA - URBANISTICA - AMBIENTE - 41)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5863&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5863&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - 4 SOLUTION SRLS 28-02-2025/3 (2025.01.227) (DETERMINA/2025/234/01-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 35)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5862&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5862&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO DI SPESA A COPERTURA DI LAVORO IN REGIME DI STRAORDINARIO PER I DIPENDENTI COMUNALI ASSEGNATI ALL'AREA 1 ECONOMICA E FINANZIARIA. ANNO 2025 (DETERMINA/2025/233/01-04-2025)( AREA 1- ECONOMICO - FINANZIARIA - 34)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5861&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5861&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO PER LAVORO IN REGIME DI STRAORDINARIO ISTRUTTORI DI VIGILANZA-ANNUALITA' 2025 (DETERMINA/2025/231/31-03-2025)(AREA 3- POLIZIA MUNICIPALE - 35)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5860&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5860&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE FATTURA - TELEIMPIANTI SRL 27-02-2025/20/IMP (2025.01.225) (DETERMINA/2025/229/31-03-2025)(AREA 3- POLIZIA MUNICIPALE - 34)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5859&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5859&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>AGGIORNAMENTO DEGLI ALBI DEI GIUDICI POPOLARI PER LE CORTI D'ASSISE E PER LE CORTI D'ASSISE D'APPELLO</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5839&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Tue, 01 Apr 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5839&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>RATEIZZAZIONE CONSORZIO DI BONIFICA ANNO 2025 (DETERMINA/2025/232/31-03-2025)( AREA 1- ECONOMICO - FINANZIARIA - 33)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5858&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5858&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>IMPEGNO DI SPESA PER SPESE VOLO A CRACOVIA PER AMMINISTRATORI IN OCCASIONE VIAGGIO AD OSWIECIM PER GIORNATA DELLA MEMORIA 2025. (DETERMINA/2025/230/31-03-2025)(AREA 2 - WELFARE - 76)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5857&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5857&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+    <item>
+      <title>LIQUIDAZIONE CONTRIBUTI ECONOMICI (DETERMINA/2025/228/31-03-2025)(AREA 2 - WELFARE - 75)</title>
+      <link>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5856&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</link>
+      <pubDate>Mon, 31 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://cloud.urbi.it/urbi/progs/urp/ur1ME001.sto?StwEvent=91000302&amp;IdMePubblica=5856&amp;curArchivio=&amp;Modale_DaControllare=idModale1&amp;SOLCollegamentoAtti=&amp;DB_NAME=n1233954</guid>
+    </item>
+  </channel>
+</rss>

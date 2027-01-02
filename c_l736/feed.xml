@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule" version="2.0">
+  <channel>
+    <creativeCommons:license>http://creativecommons.org/licenses/by/3.0/</creativeCommons:license>
+    <title>AlboPOP del comune di Venezia</title>
+    <description>L'albo pretorio POP è una versione dell'albo pretorio del tuo comune, che puoi seguire in modo più comodo.</description>
+    <link>https://aborruso.github.io/albiPOPGitHub/c_l736/feed.xml</link>
+    <atom:link rel="self" href="https://aborruso.github.io/albiPOPGitHub/c_l736/feed.xml" type="application/rss+xml"/>
+    <docs>http://albopop.it/comune/venezia/</docs>
+    <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
+    <category domain="http://albopop.it/specs#channel-category-municipality">Venezia</category>
+    <category domain="http://albopop.it/specs#channel-category-province">Venezia</category>
+    <category domain="http://albopop.it/specs#channel-category-region">Veneto</category>
+    <category domain="http://albopop.it/specs#channel-category-latitude">45.496144</category>
+    <category domain="http://albopop.it/specs#channel-category-longitude">12.244231</category>
+    <category domain="http://albopop.it/specs#channel-category-country">Italia</category>
+    <category domain="http://albopop.it/specs#channel-category-name">Comune di Venezia</category>
+    <category domain="http://albopop.it/specs#channel-category-uid">istat:027042</category>
+  </channel>
+</rss>

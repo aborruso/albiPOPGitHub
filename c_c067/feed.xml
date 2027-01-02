@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:creativeCommons="http://backend.userland.com/creativeCommonsRssModule" version="2.0">
+  <channel>
+    <creativeCommons:license>http://creativecommons.org/licenses/by/3.0/</creativeCommons:license>
+    <title>AlboPOP del comune di Castelbuono</title>
+    <description>L'albo pretorio POP è una versione dell'albo pretorio del tuo comune, che puoi seguire in modo più comodo.</description>
+    <link>https://aborruso.github.io/albiPOPGitHub/c_c067/feed.xml</link>
+    <atom:link rel="self" href="https://aborruso.github.io/albiPOPGitHub/c_c067/feed.xml" type="application/rss+xml"/>
+    <docs>https://albopop.it/comune/castelbuono/</docs>
+    <category domain="http://albopop.it/specs#channel-category-type">Comune</category>
+    <category domain="http://albopop.it/specs#channel-category-municipality">Castelbuono</category>
+    <category domain="http://albopop.it/specs#channel-category-province">Palermo</category>
+    <category domain="http://albopop.it/specs#channel-category-region">Sicilia</category>
+    <category domain="http://albopop.it/specs#channel-category-latitude">37.93142580152941</category>
+    <category domain="http://albopop.it/specs#channel-category-longitude">14.08885503592226</category>
+    <category domain="http://albopop.it/specs#channel-category-country">Italia</category>
+    <category domain="http://albopop.it/specs#channel-category-name">Comune di Castelbuono</category>
+    <category domain="http://albopop.it/specs#channel-category-uid">istat:082022</category>
+    <item>
+      <title>Avviso</title>
+      <description>Avviso pubblico esplorativo per Manifestazione di Interesse ai fini dell'affidamento diretto dell'incarico di "Data Protection Officer" - "Responsabile della Protezione Dati" D.P.O. - R.P.D. e di servizi vari di supporto per l'attuazione del regolamento U.E. 679/2016 (G.D.P.R.) in G.U.U.E. 4 maggio 2016...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30809</link>
+      <pubDate>Tue, 10 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30809</guid>
+    </item>
+    <item>
+      <title>Ordinanza</title>
+      <description>ORDINANZA VIABILITA' LAVORI VIA ORATORI...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30808</link>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30808</guid>
+    </item>
+    <item>
+      <title>Ordinanza</title>
+      <description>ORDINANZA VIABILITA' ESAMI DI GUID...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30807</link>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30807</guid>
+    </item>
+    <item>
+      <title>Ordinanza</title>
+      <description>ORDINANZA VIABILITA' LAVORI LARGO XVIII APRIL...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30806</link>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30806</guid>
+    </item>
+    <item>
+      <title>Determinazione Del Segretario Generale</title>
+      <description>Approvazione Avviso pubblico esplorativo per Manifestazione di Interesse ai fini dell'affidamento diretto dell'incarico di "Data Protection Officer" - "Responsabile della Protezione Dati" D.P.O. - R.P.D. e di servizi vari di supporto per l'attuazione del regolamento U.E. 679/2016 (G.D.P.R.) in G.U.U.E. 4 maggio 2016. ...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30805</link>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30805</guid>
+    </item>
+    <item>
+      <title>Avviso Ai Creditori</title>
+      <description>LAVORI DI MANUTENZIONE STRAORDINARIA  SUL DEMANIO IDRICO FLUVIALE DEI TORRENTI SAN NICASIO E SAN CALOGERO RICADENTI NEL COMUNE DI CASTELBUONO...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30804</link>
+      <pubDate>Mon, 09 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30804</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Liquidazione fattura n. A189 del 27/05/25  della Ditta Vallolmo Madonita S.r.l. relativa alla fornitura di pasta occorrente per la refezione scolastica mese di maggio 202...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30803</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30803</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Svincolo somme capitolo 168683...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30802</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30802</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Impegno in favore della ditta Silvestro Di Liberti per fornitura materiale elettric...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30801</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30801</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>RICHIESTA MANODOPERA FORESTALE DISTRETTO N.9...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30800</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30800</guid>
+    </item>
+    <item>
+      <title>Avviso Pubblico</title>
+      <description>BANDO - Affidamento gestione Impianto Sportivo Luigi Faill...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30799</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30799</guid>
+    </item>
+    <item>
+      <title>Ordinanza</title>
+      <description>Disinfestazione e derattizzazione del centro abitato e periferic...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30798</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30798</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari esperti in attività culturali e sviluppo del territorio pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30797</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30797</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30796</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30796</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Affidamento, tramite trattativa diretta in MEPA, all'operatore economico EP S.p.A. con sede legale in via G. Palumbo, 26 00195 Roma - p.iva/codice fiscale 05577471005, e impegno di spesa per il servizio sostitutivo di mensa mensa a favore dei dipendenti comunali mediante buoni pasto elettronici...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30795</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30795</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Liquidazione compensi esperto del Sindaco per adempimenti connessi al PNRR - Periodo maggio 202...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30794</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30794</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Liquidazione in favore della ditta Castiglia Giovanni per il noleggio e servizio di amplificazione audio/luci in occasione del progetto "Orchestra...ndo" 2025 - 3 giugno 202...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30793</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30793</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Riapertura dei termini Avviso Pubblico  per la gestione dell'impianto Sportivo Luigi Failla approvato con Deliberazione  N. 68 Del 15/05/2025.  ...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30792</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30792</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Concessione utenza idric...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30790</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30790</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Concessione utenza idric...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30789</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30789</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Liquidazione fattura n. 14 del 28/05/2025, ai sensi dell'art.17, comma 1 e 2, del D.lgs. n. 36/2023 per il progetto di miglioramento del verde pubblico e delle strade extraurbane, Cooperativa sociale GI.CO.,  P.IVA 07137080821, iscritta al RUNTS il 26/05/2023 n. di iscrizione 439459 - OdA MePA id. _5232619 del 28/03/2025...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30788</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30788</guid>
+    </item>
+    <item>
+      <title>Elenco Di Polizia Giudiziaria</title>
+      <description>ELENCO DEI RAPPORTI DEGLI UFFICIALI ED AGENTI DI POLIZIA GIUDIZIARIA E DELLE RELATIVE ORDINANZE DI SOSPENSIONE E/O DEMOLIZIONE AD OPERE O LOTTIZZAZIONI ABUSIVE D.P.R. 380/2001 ART.31 COMMA 7 RELATIVO AI MESI DI MARZO ,APRILE E MAGGIO 2025...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30787</link>
+      <pubDate>Fri, 06 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30787</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30786</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30786</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30785</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30785</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30784</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30784</guid>
+    </item>
+    <item>
+      <title>Avviso</title>
+      <description>Pubblicate le Graduatorie RIPAM Coesione Sud  funzionari pronti per l'assunzion...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30783</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30783</guid>
+    </item>
+    <item>
+      <title>Determina</title>
+      <description>Variazione di Macro aggregato e impegno di spesa per la fornitura di un tablet per il Sindaco per la consultazione del protocollo on line ed in mobilità - Affidamento diretto alla ditta Medi@com di Vincenzo Pinsin...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30782</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30782</guid>
+    </item>
+    <item>
+      <title>Determina Del Direttore  Museo Civico</title>
+      <description>Liquidazione in favore della Dott.ssa Rossella Barreca per incarico professionale di Responsabile comunicazione e grafica, mese di Maggio 2025...</description>
+      <link>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30781</link>
+      <pubDate>Thu, 05 Jun 2025 00:00:00 +0000</pubDate>
+      <guid>https://www.comune.castelbuono.pa.it/castelbuono/mc/mc_p_dettaglio.php?id_pubbl=30781</guid>
+    </item>
+  </channel>
+</rss>
