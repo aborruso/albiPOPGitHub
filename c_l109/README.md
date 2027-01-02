@@ -11,6 +11,8 @@ Il nuovo Halley ha sostituito la tabella PHP con una sessione e comandi POST. `f
 
 La scheda del portale si apre tramite posizione nella sessione e non espone un permalink verificato. Per questo **il link principale dell'item apre il documento ufficiale**, non una scheda HTML. La descrizione RSS contiene numero, periodo di pubblicazione, mittente, tipo e collegamenti a tutti gli allegati, anche quando sono documenti HTML anziché PDF.
 
+L'anno del numero viene letto dalla scheda, non dalla data: un atto registrato a fine anno può essere pubblicato in quello successivo (per esempio il 2729/2026, dal 1° gennaio 2027).
+
 I GUID usano anno e numero di pubblicazione e non cambiano se Halley rigenera il link al documento. I link già presenti nel feed vengono verificati con HEAD e riusati se disponibili; quelli scaduti vengono recuperati nuovamente dal portale. I nuovi documenti sono controllati senza cookie, verificando anche la firma dei PDF. Non si usa l'header Range, rifiutato dal firewall della fonte.
 
 Se un atto non ha allegati (il portale omette la sezione «Allegati» della scheda), l'item resta nel feed con link all'elenco dell'albo e la nota «Nessun documento allegato». A ogni esecuzione la scheda viene riletta, così un documento aggiunto dopo viene recuperato.

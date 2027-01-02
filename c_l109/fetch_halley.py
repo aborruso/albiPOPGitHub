@@ -148,9 +148,11 @@ def collect(client, cache, limit=30):
             raise ValueError(f'Pagina {page} senza atti: non aggiorno il feed')
         total_pages = int(scrape(markup, '-t', '-e', '#totalePagine')) if page == 1 else total_pages
         for item in cards:
-            if item['id'] in seen:
-                raise ValueError(f'Pubblicazione ripetuta nella paginazione: {item["id"]}')
-            seen.add(item['id'])
+            # L'elenco non riporta l'anno del numero: un atto registrato a fine anno può
+            # essere pubblicato in quello dopo. Fa fede la scheda (o la cache, che ne deriva).
+            year = int(item['start'][-4:])
+            candidates = [f'{y}-{item["number"]}' for y in (year, year - 1)]
+            item['id'] = next((c for c in candidates if c in cache), item['id'])
             documents = cache.get(item['id'], [])
             if documents:
                 try:
@@ -162,8 +164,11 @@ def collect(client, cache, limit=30):
             if not documents:
                 detail = client.post('MC02', NUMRIGA=item['position'])
                 heading = scrape(detail, '-t', '-e', '//h1[contains(.,"Pubblicazione n.")]')
-                if not re.search(rf'\b{item["number"]}/{item["id"].split("-")[0]}\b', heading):
+                found = re.search(r'\b(\d+)/(\d{4})\b', heading)
+                detail_id = f'{found[2]}-{found[1]}' if found else ''
+                if detail_id not in candidates:
                     raise ValueError(f'Dettaglio non corrispondente alla pubblicazione {item["id"]}')
+                item['id'] = detail_id
                 doc_rows = json.loads(scrape(detail, '--row', '//a[starts-with(@onclick,"MC98(") or starts-with(@onclick,"MC99(") or starts-with(@onclick,"MC96(") or starts-with(@onclick,"MC97(")]',
                                              '--field', 'action=@onclick', '--field', 'name=.//text()[normalize-space()]'))
                 documents = []
@@ -182,6 +187,9 @@ def collect(client, cache, limit=30):
                 if not documents and 'id="allegati"' in detail:
                     raise ValueError(f'Pubblicazione {item["id"]} senza documenti accessibili')
                 recovered += 1
+            if item['id'] in seen:
+                raise ValueError(f'Pubblicazione ripetuta nella paginazione: {item["id"]}')
+            seen.add(item['id'])
             item['link'] = documents[0]['url'] if documents else LISTING
             item['guid'] = GUID_PREFIX + item['id']
             attachments = '<p>Nessun documento allegato</p>'

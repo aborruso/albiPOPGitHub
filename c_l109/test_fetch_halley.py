@@ -79,6 +79,21 @@ class HalleyTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             collect(client, {})
 
+    def test_act_numbered_in_previous_year_uses_detail_year(self):
+        # Caso reale: atto 2729/2026 pubblicato dal 01-01-2027
+        client = Client()
+        original = client.post
+        client.post = lambda f, **kw: (original(f, **kw).replace('11-11-2026', '01-01-2027')
+                                       .replace('26-11-2026', '31-01-2027'))
+        with patch('fetch_halley.verify_document'):
+            first = collect(client, {})
+            self.assertEqual(first[0]['guid'], 'urn:albopop:c_l109:2026-2293')
+            self.assertIn('n. 2293/2026', first[0]['description'])
+            client.calls.clear()
+            second = collect(client, {'2026-2293': [{'name': 'Ordinanza.pdf', 'url': DOC}]})
+        self.assertEqual(second[0]['guid'], first[0]['guid'])
+        self.assertEqual([c[0] for c in client.calls], ['MC01'])
+
     def test_act_without_attachments_links_to_listing(self):
         client = Client()
         original = client.post

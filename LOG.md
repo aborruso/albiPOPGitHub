@@ -1,5 +1,9 @@
 # LOG.md
 
+## 2027-01-02
+
+- c_l109 (Terlizzi): workflow rosso dalla sera del 31/12 con `Dettaglio non corrispondente alla pubblicazione 2027-2729`. L'atto è il 2729/2026 ma la pubblicazione parte dal 01/01/2027: l'elenco non riporta l'anno del numero e lo scraper lo ricavava dalla data. Ora l'anno viene dalla scheda (o dal feed precedente, per gli atti già noti) e può essere quello della data o il precedente; ogni altro caso resta un errore. Un test nuovo (14 in tutto).
+
 ## 2026-12-28
 
 - c_h933 (San Giuseppe Jato): 9 run falliti su 54 dal 25/11, sempre isolati e sempre con timeout alla prima connessione dal runner GitHub. Aggiunta la riserva via proxy (`FONTI_PROXY_URL`, `FONTI_PROXY_TOKEN`) come in c_a965 e c_a638: se la prima connessione diretta fallisce, tutte le pagine del run passano da lì.
