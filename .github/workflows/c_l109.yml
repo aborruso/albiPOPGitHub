@@ -26,6 +26,11 @@ jobs:
         curl -LsSf https://astral.sh/uv/install.sh | sh
         uv tool install scrape-cli
         pip install --user yq==3.4.3 xmltodict==0.13.0
+    - name: Recupera il feed pubblicato, da cui lo script riusa i link già verificati
+      run: |-
+        git fetch -q origin "+refs/heads/gh-pages:refs/remotes/origin/gh-pages"
+        mkdir -p docs/c_l109
+        git show origin/gh-pages:c_l109/feed.xml >docs/c_l109/feed.xml
     - name: scarica i dati e crea feed
       env:
         SUPER_SECRET: ${{ secrets.IFTTT }}
@@ -34,6 +39,8 @@ jobs:
         cd ./c_l109
         chmod +x ./c_l109.sh
         ./c_l109.sh
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh c_l109
     - name: Committa e pusha se ci sono variazioni nei dati
       run: |-
         git config user.name "automatico"

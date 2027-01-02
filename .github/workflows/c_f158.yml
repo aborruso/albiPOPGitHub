@@ -34,6 +34,8 @@ jobs:
             [ $i -lt 3 ] && echo "Tentativo $i fallito, riprovo tra 30s..." && sleep 30
           done
 
+      - name: Pubblica il feed su gh-pages, senza storico
+        run: ./risorse/pubblica_feed.sh c_f158
       - name: Committa e pusha se ci sono variazioni
         run: |
           git config user.name "automatico"

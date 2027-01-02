@@ -34,6 +34,8 @@ jobs:
         cd ./c_c067
         chmod +x ./c_c067.sh
         ./c_c067.sh
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh c_c067
     - name: Committa e pusha se ci sono variazioni nei dati
       run: |-
         git config user.name "automatico"

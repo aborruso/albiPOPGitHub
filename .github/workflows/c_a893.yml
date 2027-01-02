@@ -40,6 +40,8 @@ jobs:
         cd ./c_a893
         chmod +x ./c_a893.sh
         ./c_a893.sh
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh c_a893
     - name: Committa e pusha se ci sono variazioni nei dati
       run: |-
         git config user.name "automatico"

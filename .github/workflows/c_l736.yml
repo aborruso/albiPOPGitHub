@@ -35,6 +35,8 @@ jobs:
         cd ./c_l736
         chmod +x ./c_l736.sh
         ./c_l736.sh
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh c_l736
     - name: Committa e pusha se ci sono variazioni nei dati
       run: |-
         git config user.name "automatico"

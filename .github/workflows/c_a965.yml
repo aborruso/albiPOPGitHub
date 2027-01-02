@@ -39,6 +39,8 @@ jobs:
         cd ./c_a965
         chmod +x ./c_a965.sh
         ./c_a965.sh
+    - name: Pubblica il feed su gh-pages, senza storico
+      run: ./risorse/pubblica_feed.sh c_a965
     - name: Committa e pusha se ci sono variazioni nei dati
       run: |-
         git config user.name "automatico"
